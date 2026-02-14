@@ -1,8 +1,7 @@
-# recruitment
-Project for sample code to recruitment
+# Страница с логином
 
-Project based on two another projects
-1. https://github.com/sskorol/mocha-allure2-example - example using allure-mocha
-2. https://github.com/goenning/typescript-selenium-example - example using selenium and findBy with typescript
+## Состав страницы&#x20;
 
-Thanks authors
+1. Хедер&#x20;
+2. Карусель предложений сайта
+3. Форма логина
